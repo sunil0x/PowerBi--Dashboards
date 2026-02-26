@@ -1,10 +1,10 @@
-Amazon Sales Analysis Dashboard 📊
+## Amazon Sales Analysis Dashboard 📊
 This is my first Power BI project, where I transformed raw Amazon sales data into an interactive dashboard to track business performance and seasonality.
 
-🚀 The Goal
+###🚀 The Goal
 The objective was to move beyond static spreadsheets and create a dynamic "Scoreboard" that highlights KPIs (Key Performance Indicators) like Year-to-Date (YTD) sales and product trends.
 
-🛠️ The Process
+#🛠️ The Process
 1. Data Cleaning & Transformation
 Tool: Power Query
 
@@ -29,14 +29,14 @@ Theme: I chose a Dark Mode interface to make the high-level KPIs pop.
 
 Interactivity: I added slicers for "Product Category" and "Quarter" so users can drill down into specific data points.
 
-📈 Key Insights
+###📈 Key Insights
 Seasonality: There is a significant sales spike starting in September, indicating a strong Q4 performance.
 
 Top Category: Men’s Shoes are the primary revenue driver, accounting for nearly $1M in YTD sales.
 
 Engagement: SanDisk products lead in customer reviews, suggesting high volume and brand trust.
 
-📂 Repository Contents
+###📂 Repository Contents
 Amazon_Sales_Dashboard.pbix: The full Power BI file.
 
 Amazon_Data.csv: The raw dataset used for this analysis.
